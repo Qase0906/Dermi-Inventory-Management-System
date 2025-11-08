@@ -2,7 +2,8 @@ import React, { useEffect, useState } from "react";
 import { IoIosAdd } from "react-icons/io";
 import { supabase } from "../lib/supabase";
 
-const UsersPage = () => {
+const Users = () => {
+
   const [showModal, setShowModal] = useState(false);
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -228,4 +229,4 @@ const UsersPage = () => {
   );
 };
 
-export default UsersPage;
+export default Users;

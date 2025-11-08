@@ -9,11 +9,11 @@ import Sales from "./Pages/Sales";
 import ProtectedRout from "./Components/ProtectedRout";
 import UnauthenticatedRoute from "./Components/UnauthenticatedRoute";
 import CashierDashboard from "./Pages/CashierDashboard";
-import UsersPage from "./Pages/usersPage";
 import StockManagement from "./Pages/StockManagement";
 import ReportPage from "./Pages/ReportPage";
 import ChangePasswordPage from "./Pages/ChangePasswordPage";
 import ProfilePage from "./Pages/ProfilePage";
+import Users from "./Pages/Users";
 
 function App() {
   return (
@@ -78,7 +78,7 @@ function App() {
             path="users"
             element={
               <ProtectedRout>
-                <UsersPage />
+                <Users />
               </ProtectedRout>
             }
           />
