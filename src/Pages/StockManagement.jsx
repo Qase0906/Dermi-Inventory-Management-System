@@ -19,7 +19,7 @@ const StockManagement = () => {
   const [loading, setLoading] = useState(false);
   const [message, setMessage] = useState(false);
   const [limit, setLimit] = useState(5);
-  const [totalProducts, setTotalProducts] = useState([]);
+  
   
 
   useEffect(() => {
@@ -41,8 +41,7 @@ const StockManagement = () => {
     } finally {
       setLoading(false);
     }
-
-    return data;
+    
   };
 
   const fetchStock = async () => {
@@ -62,8 +61,7 @@ const StockManagement = () => {
     } finally {
       setLoading(false);
     }
-
-    return data;
+    
   };
 
   //   Stock
