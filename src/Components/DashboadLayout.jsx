@@ -278,6 +278,14 @@ const DashboadLayout = () => {
                         >
                           Profile
                         </Link>
+                        <div className="">
+                          <h2
+                            className="cursor-pointer"
+                            onClick={() => logout()}
+                          >
+                            Logout
+                          </h2>
+                        </div>
                       </div>
                     )}
                   </div>
